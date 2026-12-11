@@ -1,0 +1,199 @@
+/* YEEDIPAY — shared responsive layer (all surfaces) */
+html{
+  overflow-x:clip;
+  max-width:100%;
+  -webkit-text-size-adjust:100%;
+  text-size-adjust:100%;
+}
+body{
+  overflow-x:clip;
+  max-width:100%;
+  min-width:0;
+}
+img,video,canvas,svg{max-width:100%;height:auto}
+.wrap,.sa-wrap,.yp-body,.yp-main,.cust-main{min-width:0;width:100%}
+.scroll,.yp-table-wrap,.col-table-wrap,.sa-txn-table-wrap,.table-scroll{
+  overflow-x:auto;
+  max-width:100%;
+  -webkit-overflow-scrolling:touch;
+}
+.scroll table,.yp-table-wrap .yp-table,.col-table-wrap .col-table,.sa-txn-table-wrap .sa-txn-table,.table-scroll table{
+  width:100%;
+}
+input,select,textarea,button,.btn,.yp-btn{
+  max-width:100%;
+}
+@media (pointer:coarse){
+  button,.btn,.yp-btn,.yp-nav a,.yp-logout,.nav-tabs a,.sa-nav a,a.pay-go,button.pay-go{
+    min-height:44px;
+  }
+  .yp-eye,.yp-bell{min-width:44px;min-height:44px}
+}
+@media (max-width:480px){
+  .row,.yp-range,.yp-form-actions,.sa-inline,.br-actions{flex-direction:column;align-items:stretch}
+  .row .btn,.row button,.row .btn2,.yp-range .yp-btn{width:100%}
+  .pay-verify-card,.pay-pop-card{max-width:calc(100vw - 24px);padding:22px 16px;max-height:calc(100dvh - 24px);overflow-y:auto}
+  .qrbox canvas,.qrbox img:not(.qr-brand){max-width:min(280px,100%)!important;height:auto!important}
+}
+@media (max-width:768px){
+  .money-grid,.money-grid-3,.grid{grid-template-columns:1fr!important}
+  .br-2,.br-3,.sa-form-grid,.sa-form-grid-4,.sa-filters{grid-template-columns:1fr!important}
+  h1{font-size:clamp(1.25rem,5vw,1.85rem)}
+}
+@media (max-width:1024px){
+  .txn-filters{align-items:stretch}
+  .txn-filters>*{flex:1 1 140px;min-width:0}
+}
+
+/* Customer portal — mobile nav drawer */
+.yp-menu-btn,.yp-nav-backdrop{display:none}
+@media (max-width:900px){
+  .yp-menu-btn{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    gap:8px;
+    background:#fff;
+    border:1px solid var(--line,#ececef);
+    border-radius:10px;
+    padding:8px 12px;
+    font:inherit;
+    font-weight:800;
+    color:var(--ink,#171719);
+    cursor:pointer;
+    min-height:44px;
+  }
+  .yp-nav-backdrop{
+    position:fixed;
+    inset:0;
+    background:rgba(23,23,25,.45);
+    z-index:35;
+    border:0;
+    padding:0;
+    cursor:pointer;
+  }
+  .yp-app.yp-nav-open .yp-nav-backdrop{display:block}
+  .yp-app{position:relative}
+  .yp-side{
+    position:fixed;
+    left:0;
+    top:0;
+    bottom:0;
+    z-index:40;
+    width:min(280px,88vw);
+    max-width:100%;
+    transform:translateX(-105%);
+    transition:transform .2s ease;
+    box-shadow:var(--shadow,0 10px 28px rgba(23,23,25,.15));
+    overflow-y:auto;
+    flex-direction:column!important;
+    padding:18px 0 14px!important;
+  }
+  .yp-app.yp-nav-open .yp-side{transform:translateX(0)}
+  .yp-nav{flex-direction:column!important;overflow:visible!important;padding:0!important}
+  .yp-nav a,.yp-logout{
+    border-bottom:0!important;
+    border-left:3px solid transparent!important;
+    white-space:normal!important;
+  }
+  .yp-logout{margin-top:auto!important}
+  .yp-top{align-items:center;flex-wrap:wrap}
+  .yp-top-spacer{flex:1;min-width:8px}
+}
+
+/* Admin — collapsible top nav */
+.nav-menu-btn{display:none}
+@media (max-width:900px){
+  .top-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;width:100%}
+  .nav-menu-btn{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    background:rgba(255,255,255,.12);
+    color:#fff;
+    border:1px solid rgba(255,255,255,.2);
+    border-radius:10px;
+    padding:10px 14px;
+    font:inherit;
+    font-weight:800;
+    cursor:pointer;
+    min-height:44px;
+  }
+  .nav-tabs{display:none;flex-direction:column;align-items:stretch;width:100%;margin-top:8px}
+  .nav-tabs.is-open{display:flex}
+  .nav-tabs a{margin:0;width:100%;text-align:left}
+}
+
+/* Super Admin — collapsible nav */
+.sa-menu-btn{display:none}
+@media (min-width:901px){
+  .sa-top{flex-direction:row;align-items:center;flex-wrap:wrap}
+  .sa-top-bar{width:auto;flex:0 0 auto}
+  .sa-nav{flex:1}
+  .sa-user{margin-left:auto!important;width:auto!important}
+}
+@media (max-width:900px){
+  .sa-top-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;flex-wrap:wrap}
+  .sa-menu-btn{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    background:rgba(255,255,255,.12);
+    color:#fff;
+    border:1px solid rgba(255,255,255,.2);
+    border-radius:10px;
+    padding:10px 14px;
+    font:inherit;
+    font-weight:800;
+    cursor:pointer;
+    min-height:44px;
+  }
+  .sa-nav{display:none;flex-direction:column;align-items:stretch;width:100%;gap:4px}
+  .sa-nav.is-open{display:flex}
+  .sa-nav a{width:100%}
+  .sa-user{width:100%;margin-left:0!important;white-space:normal}
+}
+
+/* ===== Responsive hardening (found by tests/e2e/manual/responsive-audit.js) ===== */
+/* 1. Grid/flex children may shrink below their content width, so one wide input or label can no
+      longer push a form past the screen edge (html/body use overflow-x:clip, which would hide it). */
+.yp-ticket-form>*,.grid>*,.sa-form-grid>*,.br-2>*,.br-3>*,.money-grid>*{min-width:0}
+:where(.yp-ticket-form,.grid,.sa-form-grid,.br-2,.br-3) :is(input:not([type=checkbox]):not([type=radio]):not([type=file]),select,textarea){width:100%;min-width:0}
+@media (max-width:900px){
+  .yp-ticket-form,.yp-stats,.yp-invoice-grid,.yp-facts{grid-template-columns:minmax(0,1fr)!important}
+}
+/* 2. Long identifiers (UPI IDs, URLs, payment references) wrap instead of being cut off. */
+.mono,code,kbd,samp{overflow-wrap:anywhere;word-break:break-word}
+a{overflow-wrap:anywhere}
+/* 3. A table wider than the screen scrolls sideways instead of being cut off.
+      Wrap a wide table in <div class="table-wrap"> (tables already in .yp-table-wrap/.scroll/.sa-table-wrap are fine). */
+.sa-table-wrap,.table-wrap{overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch}
+/* 4. Phones: stacked date/range fields were inheriting flex:1 1 140px, i.e. 140px TALL in a column. */
+@media (max-width:480px){
+  .yp-range input,.yp-range select{flex:0 0 auto;width:100%;min-height:44px}
+}
+/* 5. Empty-table messages sit at the left edge so they stay visible inside a scrolling table. */
+.yp-table td.yp-empty,td.yp-empty{text-align:left;white-space:normal}
+
+/* ===== Super Admin: tap targets and wide tables (phones/tablets) ===== */
+@media (max-width:900px){
+  .sa-body input:not([type=checkbox]):not([type=radio]):not([type=hidden]):not([type=file]),
+  .sa-body select,
+  .sa-body .sa-btn,.sa-body .sa-btn-gray,.sa-body .sa-use-btn,.sa-body .sa-filter-btn,.sa-body .sa-create-btn{min-height:44px}
+  .sa-body .sa-link-btn{min-height:44px;display:inline-flex;align-items:center;padding:0 6px}
+  .sa-body .sa-user a{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}
+  .sa-body .sa-panel,.sa-body .sa-card{padding:16px 14px}
+  .sa-body .sa-inline>*{flex:1 1 100%;min-width:0}
+  .sa-body .sa-table{min-width:560px}
+  /* Withdrawal Requests is the widest table: keep it scrollable inside its panel */
+  .sa-body .sa-table td .sa-inline{min-width:200px}
+}
+@media (max-width:480px){
+  .sa-body .sa-wrap{padding-left:12px;padding-right:12px}
+  .sa-body .sa-top{padding:12px}
+}
+
+/* Mobile fixes: tap targets >=44px for form buttons */
+@media (max-width:768px){
+  .sa-body button,.sa-body .btn,.sa-body input[type=submit]{min-height:44px}
+}

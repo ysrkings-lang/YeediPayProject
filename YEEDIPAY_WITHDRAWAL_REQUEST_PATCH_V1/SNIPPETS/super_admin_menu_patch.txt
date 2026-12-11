@@ -1,0 +1,7 @@
+TARGET: existing Super Admin navigation partial/header (the same place that currently renders Dashboard / Banks & Routing / ... / Payout).
+
+ADD ONE LINK ONLY, preferably immediately after Payout:
+
+<a href="<?=e(url('/super-admin/withdrawal-requests'))?>">Withdrawal Requests</a>
+
+Do not rename/reorder/remove existing menu items.

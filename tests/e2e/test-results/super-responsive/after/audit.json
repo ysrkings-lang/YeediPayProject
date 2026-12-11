@@ -1,0 +1,452 @@
+[
+ {
+  "w": 390,
+  "u": "/",
+  "status": 200,
+  "sw": 390,
+  "iw": 390,
+  "bodySw": 390,
+  "leaks": [],
+  "nleaks": 0,
+  "small": 0,
+  "smallEx": []
+ },
+ {
+  "w": 390,
+  "u": "/transactions",
+  "status": 200,
+  "sw": 390,
+  "iw": 390,
+  "bodySw": 390,
+  "leaks": [],
+  "nleaks": 0,
+  "small": 0,
+  "smallEx": []
+ },
+ {
+  "w": 390,
+  "u": "/customer-accounts",
+  "status": 200,
+  "sw": 390,
+  "iw": 390,
+  "bodySw": 390,
+  "leaks": [],
+  "nleaks": 0,
+  "small": 0,
+  "smallEx": []
+ },
+ {
+  "w": 390,
+  "u": "/banks",
+  "status": 200,
+  "sw": 390,
+  "iw": 390,
+  "bodySw": 390,
+  "leaks": [],
+  "nleaks": 0,
+  "small": 0,
+  "smallEx": []
+ },
+ {
+  "w": 390,
+  "u": "/admin-users",
+  "status": 200,
+  "sw": 390,
+  "iw": 390,
+  "bodySw": 390,
+  "leaks": [],
+  "nleaks": 0,
+  "small": 0,
+  "smallEx": []
+ },
+ {
+  "w": 390,
+  "u": "/billing",
+  "status": 200,
+  "sw": 390,
+  "iw": 390,
+  "bodySw": 390,
+  "leaks": [],
+  "nleaks": 0,
+  "small": 0,
+  "smallEx": []
+ },
+ {
+  "w": 390,
+  "u": "/gst",
+  "status": 200,
+  "sw": 390,
+  "iw": 390,
+  "bodySw": 390,
+  "leaks": [],
+  "nleaks": 0,
+  "small": 1,
+  "smallEx": [
+   "A.sa-month-link h=18"
+  ]
+ },
+ {
+  "w": 390,
+  "u": "/reports",
+  "status": 200,
+  "sw": 390,
+  "iw": 390,
+  "bodySw": 390,
+  "leaks": [],
+  "nleaks": 0,
+  "small": 0,
+  "smallEx": []
+ },
+ {
+  "w": 390,
+  "u": "/tickets",
+  "status": 200,
+  "sw": 390,
+  "iw": 390,
+  "bodySw": 390,
+  "leaks": [],
+  "nleaks": 0,
+  "small": 0,
+  "smallEx": []
+ },
+ {
+  "w": 390,
+  "u": "/wallet",
+  "status": 200,
+  "sw": 390,
+  "iw": 390,
+  "bodySw": 390,
+  "leaks": [],
+  "nleaks": 0,
+  "small": 2,
+  "smallEx": [
+   "BUTTON. h=21",
+   "BUTTON. h=21"
+  ]
+ },
+ {
+  "w": 390,
+  "u": "/withdrawal-requests",
+  "status": 200,
+  "sw": 390,
+  "iw": 390,
+  "bodySw": 390,
+  "leaks": [],
+  "nleaks": 0,
+  "small": 0,
+  "smallEx": []
+ },
+ {
+  "w": 768,
+  "u": "/",
+  "status": 200,
+  "sw": 768,
+  "iw": 768,
+  "bodySw": 768,
+  "leaks": [],
+  "nleaks": 0,
+  "small": 0,
+  "smallEx": []
+ },
+ {
+  "w": 768,
+  "u": "/transactions",
+  "status": 200,
+  "sw": 768,
+  "iw": 768,
+  "bodySw": 768,
+  "leaks": [],
+  "nleaks": 0,
+  "small": 0,
+  "smallEx": []
+ },
+ {
+  "w": 768,
+  "u": "/customer-accounts",
+  "status": 200,
+  "sw": 768,
+  "iw": 768,
+  "bodySw": 768,
+  "leaks": [],
+  "nleaks": 0,
+  "small": 0,
+  "smallEx": []
+ },
+ {
+  "w": 768,
+  "u": "/banks",
+  "status": 200,
+  "sw": 768,
+  "iw": 768,
+  "bodySw": 768,
+  "leaks": [],
+  "nleaks": 0,
+  "small": 0,
+  "smallEx": []
+ },
+ {
+  "w": 768,
+  "u": "/admin-users",
+  "status": 200,
+  "sw": 768,
+  "iw": 768,
+  "bodySw": 768,
+  "leaks": [],
+  "nleaks": 0,
+  "small": 0,
+  "smallEx": []
+ },
+ {
+  "w": 768,
+  "u": "/billing",
+  "status": 200,
+  "sw": 768,
+  "iw": 768,
+  "bodySw": 768,
+  "leaks": [],
+  "nleaks": 0,
+  "small": 0,
+  "smallEx": []
+ },
+ {
+  "w": 768,
+  "u": "/gst",
+  "status": 200,
+  "sw": 768,
+  "iw": 768,
+  "bodySw": 768,
+  "leaks": [],
+  "nleaks": 0,
+  "small": 1,
+  "smallEx": [
+   "A.sa-month-link h=18"
+  ]
+ },
+ {
+  "w": 768,
+  "u": "/reports",
+  "status": 200,
+  "sw": 768,
+  "iw": 768,
+  "bodySw": 768,
+  "leaks": [],
+  "nleaks": 0,
+  "small": 0,
+  "smallEx": []
+ },
+ {
+  "w": 768,
+  "u": "/tickets",
+  "status": 200,
+  "sw": 768,
+  "iw": 768,
+  "bodySw": 768,
+  "leaks": [],
+  "nleaks": 0,
+  "small": 0,
+  "smallEx": []
+ },
+ {
+  "w": 768,
+  "u": "/wallet",
+  "status": 200,
+  "sw": 768,
+  "iw": 768,
+  "bodySw": 768,
+  "leaks": [],
+  "nleaks": 0,
+  "small": 2,
+  "smallEx": [
+   "BUTTON. h=21",
+   "BUTTON. h=21"
+  ]
+ },
+ {
+  "w": 768,
+  "u": "/withdrawal-requests",
+  "status": 200,
+  "sw": 768,
+  "iw": 768,
+  "bodySw": 768,
+  "leaks": [],
+  "nleaks": 0,
+  "small": 0,
+  "smallEx": []
+ },
+ {
+  "w": 1280,
+  "u": "/",
+  "status": 200,
+  "sw": 1280,
+  "iw": 1280,
+  "bodySw": 1280,
+  "leaks": [],
+  "nleaks": 0,
+  "small": 12,
+  "smallEx": [
+   "A.sa-on h=29",
+   "A. h=29",
+   "A. h=29"
+  ]
+ },
+ {
+  "w": 1280,
+  "u": "/transactions",
+  "status": 200,
+  "sw": 1280,
+  "iw": 1280,
+  "bodySw": 1280,
+  "leaks": [],
+  "nleaks": 0,
+  "small": 23,
+  "smallEx": [
+   "A. h=29",
+   "A.sa-on h=29",
+   "A. h=29"
+  ]
+ },
+ {
+  "w": 1280,
+  "u": "/customer-accounts",
+  "status": 200,
+  "sw": 1280,
+  "iw": 1280,
+  "bodySw": 1280,
+  "leaks": [],
+  "nleaks": 0,
+  "small": 12,
+  "smallEx": [
+   "A. h=29",
+   "A. h=29",
+   "A.sa-on h=29"
+  ]
+ },
+ {
+  "w": 1280,
+  "u": "/banks",
+  "status": 200,
+  "sw": 1280,
+  "iw": 1280,
+  "bodySw": 1280,
+  "leaks": [],
+  "nleaks": 0,
+  "small": 23,
+  "smallEx": [
+   "A. h=29",
+   "A. h=29",
+   "A. h=29"
+  ]
+ },
+ {
+  "w": 1280,
+  "u": "/admin-users",
+  "status": 200,
+  "sw": 1280,
+  "iw": 1280,
+  "bodySw": 1280,
+  "leaks": [],
+  "nleaks": 0,
+  "small": 15,
+  "smallEx": [
+   "A. h=29",
+   "A. h=29",
+   "A. h=29"
+  ]
+ },
+ {
+  "w": 1280,
+  "u": "/billing",
+  "status": 200,
+  "sw": 1280,
+  "iw": 1280,
+  "bodySw": 1280,
+  "leaks": [],
+  "nleaks": 0,
+  "small": 54,
+  "smallEx": [
+   "A. h=29",
+   "A. h=29",
+   "A. h=29"
+  ]
+ },
+ {
+  "w": 1280,
+  "u": "/gst",
+  "status": 200,
+  "sw": 1280,
+  "iw": 1280,
+  "bodySw": 1280,
+  "leaks": [],
+  "nleaks": 0,
+  "small": 15,
+  "smallEx": [
+   "A. h=29",
+   "A. h=29",
+   "A. h=29"
+  ]
+ },
+ {
+  "w": 1280,
+  "u": "/reports",
+  "status": 200,
+  "sw": 1280,
+  "iw": 1280,
+  "bodySw": 1280,
+  "leaks": [],
+  "nleaks": 0,
+  "small": 12,
+  "smallEx": [
+   "A. h=29",
+   "A. h=29",
+   "A. h=29"
+  ]
+ },
+ {
+  "w": 1280,
+  "u": "/tickets",
+  "status": 200,
+  "sw": 1280,
+  "iw": 1280,
+  "bodySw": 1280,
+  "leaks": [],
+  "nleaks": 0,
+  "small": 13,
+  "smallEx": [
+   "A. h=29",
+   "A. h=29",
+   "A. h=29"
+  ]
+ },
+ {
+  "w": 1280,
+  "u": "/wallet",
+  "status": 200,
+  "sw": 1280,
+  "iw": 1280,
+  "bodySw": 1280,
+  "leaks": [],
+  "nleaks": 0,
+  "small": 14,
+  "smallEx": [
+   "A. h=29",
+   "A. h=29",
+   "A. h=29"
+  ]
+ },
+ {
+  "w": 1280,
+  "u": "/withdrawal-requests",
+  "status": 200,
+  "sw": 1280,
+  "iw": 1280,
+  "bodySw": 1280,
+  "leaks": [],
+  "nleaks": 0,
+  "small": 12,
+  "smallEx": [
+   "A. h=29",
+   "A. h=29",
+   "A. h=29"
+  ]
+ }
+]

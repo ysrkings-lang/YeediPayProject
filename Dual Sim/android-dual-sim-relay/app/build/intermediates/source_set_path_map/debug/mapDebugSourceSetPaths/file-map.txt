@@ -1,0 +1,34 @@
+in.yeedipay.dualrelay.app-lifecycle-livedata-core-2.6.2-0 C:\Users\HP\.gradle\caches\8.11.1\transforms\077f1b02e54db24bd1d3b080e47144b8\transformed\lifecycle-livedata-core-2.6.2\res
+in.yeedipay.dualrelay.app-tracing-ktx-1.2.0-1 C:\Users\HP\.gradle\caches\8.11.1\transforms\0ebdd12c328a54042ff0169375ef1b92\transformed\tracing-ktx-1.2.0\res
+in.yeedipay.dualrelay.app-lifecycle-process-2.6.2-2 C:\Users\HP\.gradle\caches\8.11.1\transforms\2c0e5ce565d75bfa22b96df232c96979\transformed\lifecycle-process-2.6.2\res
+in.yeedipay.dualrelay.app-activity-1.7.0-3 C:\Users\HP\.gradle\caches\8.11.1\transforms\335da4b78f9a5422cb6e0298e1be5d77\transformed\activity-1.7.0\res
+in.yeedipay.dualrelay.app-fragment-1.5.4-4 C:\Users\HP\.gradle\caches\8.11.1\transforms\4c23f565ee7df427a26bb8ab05d2ea06\transformed\fragment-1.5.4\res
+in.yeedipay.dualrelay.app-startup-runtime-1.1.1-5 C:\Users\HP\.gradle\caches\8.11.1\transforms\4dac1c648ed47ab80dc73fd21f1f5d3f\transformed\startup-runtime-1.1.1\res
+in.yeedipay.dualrelay.app-lifecycle-service-2.6.2-6 C:\Users\HP\.gradle\caches\8.11.1\transforms\53592c5c43977a96582e2de2be9587f5\transformed\lifecycle-service-2.6.2\res
+in.yeedipay.dualrelay.app-room-runtime-2.6.1-7 C:\Users\HP\.gradle\caches\8.11.1\transforms\537f46b8746e0e7a6611fb819343c09a\transformed\room-runtime-2.6.1\res
+in.yeedipay.dualrelay.app-sqlite-2.4.0-8 C:\Users\HP\.gradle\caches\8.11.1\transforms\60731921d78133859a0fde9d7581c412\transformed\sqlite-2.4.0\res
+in.yeedipay.dualrelay.app-lifecycle-livedata-2.6.2-9 C:\Users\HP\.gradle\caches\8.11.1\transforms\78ffb4fe048cfe02fe5c049e050230e2\transformed\lifecycle-livedata-2.6.2\res
+in.yeedipay.dualrelay.app-savedstate-1.2.1-10 C:\Users\HP\.gradle\caches\8.11.1\transforms\7e5ab385023e82574f12007ff76c8c59\transformed\savedstate-1.2.1\res
+in.yeedipay.dualrelay.app-lifecycle-viewmodel-savedstate-2.6.2-11 C:\Users\HP\.gradle\caches\8.11.1\transforms\8822c28bb035aa2bb4e37ac20616a1a4\transformed\lifecycle-viewmodel-savedstate-2.6.2\res
+in.yeedipay.dualrelay.app-core-1.15.0-12 C:\Users\HP\.gradle\caches\8.11.1\transforms\8ad2ed1cf83e30168ae442c67430bf72\transformed\core-1.15.0\res
+in.yeedipay.dualrelay.app-profileinstaller-1.3.1-13 C:\Users\HP\.gradle\caches\8.11.1\transforms\9587475b468d9b96a89543e0fd3b364e\transformed\profileinstaller-1.3.1\res
+in.yeedipay.dualrelay.app-work-runtime-2.10.0-14 C:\Users\HP\.gradle\caches\8.11.1\transforms\95d8570bdcf859f31b9c4504fecadd99\transformed\work-runtime-2.10.0\res
+in.yeedipay.dualrelay.app-annotation-experimental-1.4.1-15 C:\Users\HP\.gradle\caches\8.11.1\transforms\98f1395b58616e73094b39b1afc6f0de\transformed\annotation-experimental-1.4.1\res
+in.yeedipay.dualrelay.app-appcompat-resources-1.7.0-16 C:\Users\HP\.gradle\caches\8.11.1\transforms\9f25cba42699a41ecc57b791663742b2\transformed\appcompat-resources-1.7.0\res
+in.yeedipay.dualrelay.app-lifecycle-viewmodel-2.6.2-17 C:\Users\HP\.gradle\caches\8.11.1\transforms\9f36f816bf1902ca930ee0e9bafe9153\transformed\lifecycle-viewmodel-2.6.2\res
+in.yeedipay.dualrelay.app-appcompat-1.7.0-18 C:\Users\HP\.gradle\caches\8.11.1\transforms\b29a051f732d2a2f84392ee7b43c8232\transformed\appcompat-1.7.0\res
+in.yeedipay.dualrelay.app-tracing-1.2.0-19 C:\Users\HP\.gradle\caches\8.11.1\transforms\cbeccf8158f1378c2347bc7219a817d6\transformed\tracing-1.2.0\res
+in.yeedipay.dualrelay.app-lifecycle-runtime-2.6.2-20 C:\Users\HP\.gradle\caches\8.11.1\transforms\d82b954d7f29a3356f4d75866c5d4a50\transformed\lifecycle-runtime-2.6.2\res
+in.yeedipay.dualrelay.app-core-runtime-2.2.0-21 C:\Users\HP\.gradle\caches\8.11.1\transforms\d87b18e27f4cb4f5677c1f8adef99725\transformed\core-runtime-2.2.0\res
+in.yeedipay.dualrelay.app-emoji2-views-helper-1.3.0-22 C:\Users\HP\.gradle\caches\8.11.1\transforms\dec1439401c7995b6316b8a7d2bedead\transformed\emoji2-views-helper-1.3.0\res
+in.yeedipay.dualrelay.app-sqlite-framework-2.4.0-23 C:\Users\HP\.gradle\caches\8.11.1\transforms\df3eacb5e81731edfe201eca4f60074f\transformed\sqlite-framework-2.4.0\res
+in.yeedipay.dualrelay.app-room-ktx-2.6.1-24 C:\Users\HP\.gradle\caches\8.11.1\transforms\eb3820f68e50961d1fcbe26705017ba5\transformed\room-ktx-2.6.1\res
+in.yeedipay.dualrelay.app-emoji2-1.3.0-25 C:\Users\HP\.gradle\caches\8.11.1\transforms\f80625029a223ca1f6446085fe87fb4d\transformed\emoji2-1.3.0\res
+in.yeedipay.dualrelay.app-core-ktx-1.15.0-26 C:\Users\HP\.gradle\caches\8.11.1\transforms\ff80c9deb51c28cc6eaa7b7ce602511a\transformed\core-ktx-1.15.0\res
+in.yeedipay.dualrelay.app-pngs-27 D:\Downloads\YEEDIPAY_5PHONE_10SIM_FULL_SOURCE_2026-10-28\Dual Sim\android-dual-sim-relay\app\build\generated\res\pngs\debug
+in.yeedipay.dualrelay.app-resValues-28 D:\Downloads\YEEDIPAY_5PHONE_10SIM_FULL_SOURCE_2026-10-28\Dual Sim\android-dual-sim-relay\app\build\generated\res\resValues\debug
+in.yeedipay.dualrelay.app-packageDebugResources-29 D:\Downloads\YEEDIPAY_5PHONE_10SIM_FULL_SOURCE_2026-10-28\Dual Sim\android-dual-sim-relay\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+in.yeedipay.dualrelay.app-packageDebugResources-30 D:\Downloads\YEEDIPAY_5PHONE_10SIM_FULL_SOURCE_2026-10-28\Dual Sim\android-dual-sim-relay\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+in.yeedipay.dualrelay.app-debug-31 D:\Downloads\YEEDIPAY_5PHONE_10SIM_FULL_SOURCE_2026-10-28\Dual Sim\android-dual-sim-relay\app\build\intermediates\merged_res\debug\mergeDebugResources
+in.yeedipay.dualrelay.app-debug-32 D:\Downloads\YEEDIPAY_5PHONE_10SIM_FULL_SOURCE_2026-10-28\Dual Sim\android-dual-sim-relay\app\src\debug\res
+in.yeedipay.dualrelay.app-main-33 D:\Downloads\YEEDIPAY_5PHONE_10SIM_FULL_SOURCE_2026-10-28\Dual Sim\android-dual-sim-relay\app\src\main\res

@@ -1,0 +1,28 @@
+# Apache — single domain https://test.yeedipay.in
+
+# DocumentRoot must be the YEEDIPAY project root (where index.php and .htaccess live).
+# Enable: a2enmod rewrite ssl headers
+
+<VirtualHost *:80>
+  ServerName test.yeedipay.in
+  Redirect permanent / https://test.yeedipay.in/
+</VirtualHost>
+
+<VirtualHost *:443>
+  ServerName test.yeedipay.in
+  DocumentRoot /var/www/yeedipay
+  <Directory /var/www/yeedipay>
+    AllowOverride All
+    Require all granted
+  </Directory>
+  SSLEngine on
+  SSLCertificateFile /etc/ssl/certs/test.yeedipay.in.crt
+  SSLCertificateKeyFile /etc/ssl/private/test.yeedipay.in.key
+  # Optional: SSLCertificateChainFile /etc/ssl/certs/test.yeedipay.in-chain.pem
+</VirtualHost>
+
+# Routes (handled by index.php + .htaccess):
+#   https://test.yeedipay.in/admin/...
+#   https://test.yeedipay.in/super-admin/...
+#   https://test.yeedipay.in/sms/...
+#   https://test.yeedipay.in/p/CUSTxxxx, /login, /api/bank-relay/webhook_bank_sms.php, ...

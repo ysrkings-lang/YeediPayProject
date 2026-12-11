@@ -1,0 +1,11 @@
+Phone,Physical SIM,Logical Route,QR Label,Bank,Receiving Account Last4,Admin Device ID,Heartbeat Ready,QR Mapped,Live Test Passed
+PHONE-01,SIM-1,Route-01,QR-01,,,,NO,NO,NO
+PHONE-01,SIM-2,Route-02,QR-02,,,,NO,NO,NO
+PHONE-02,SIM-1,Route-03,QR-03,,,,NO,NO,NO
+PHONE-02,SIM-2,Route-04,QR-04,,,,NO,NO,NO
+PHONE-03,SIM-1,Route-05,QR-05,,,,NO,NO,NO
+PHONE-03,SIM-2,Route-06,QR-06,,,,NO,NO,NO
+PHONE-04,SIM-1,Route-07,QR-07,,,,NO,NO,NO
+PHONE-04,SIM-2,Route-08,QR-08,,,,NO,NO,NO
+PHONE-05,SIM-1,Route-09,QR-09,,,,NO,NO,NO
+PHONE-05,SIM-2,Route-10,QR-10,,,,NO,NO,NO

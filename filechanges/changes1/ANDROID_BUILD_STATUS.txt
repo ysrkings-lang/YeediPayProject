@@ -1,0 +1,3 @@
+Canonical Android Dual-SIM Relay source: android-dual-sim-relay/
+Production policy: HTTPS only (usesCleartextTraffic=false).
+No APK is shipped in this release. Build and sign a fresh release APK from this canonical source with Android SDK 35; never reuse an older/debug APK.

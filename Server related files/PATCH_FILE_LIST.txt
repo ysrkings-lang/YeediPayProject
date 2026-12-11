@@ -1,0 +1,25 @@
+YEEDIPAY 5-Phone / 10-SIM upgrade patch
+======================================
+Merge these files over the current Oct-26 YEEDIPAY server.
+DO NOT replace the live .env or runtime storage.
+
+Server code:
+- app/BankSmsService.php
+- app/PaymentRouteService.php
+- admin/public/index.php
+- admin/views/bank_sms.php
+- customer/views/_payment_start.php
+
+Deployment/tools/tests/docs:
+- .env.example (reference only)
+- tools/* included in this patch
+- tests/* included in this patch
+- deploy/PHONE_RELAY_SERVER_INSTALL.sh
+- database/migrations/*
+- docs/*
+
+Android:
+- android-dual-sim-relay/ complete build-ready source + Gradle wrapper
+
+Recommended after merge:
+  bash deploy/PHONE_RELAY_SERVER_INSTALL.sh

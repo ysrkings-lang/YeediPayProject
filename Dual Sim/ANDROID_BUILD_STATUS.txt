@@ -1,0 +1,3 @@
+Android Dual-SIM Relay source is included and source/parser/security contracts were verified.
+A fresh APK binary is NOT included because Android SDK is not installed in the build environment used for this release.
+Build a fresh APK from android-dual-sim-relay/ with Android Studio / SDK 35; do not reuse the older relay APK.

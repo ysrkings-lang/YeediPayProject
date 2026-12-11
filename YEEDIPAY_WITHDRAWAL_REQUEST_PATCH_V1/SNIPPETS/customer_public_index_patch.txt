@@ -1,0 +1,41 @@
+TARGET: <PROJECT_ROOT>/customer/public/index.php
+DO NOT replace the whole file. Merge only these blocks into the EXISTING /c/{CODE}/withdrawals handling.
+
+1) Near other app service imports / bootstrap:
+use App\WithdrawalRequestService;
+
+2) EXISTING GET route /c/{CODE}/withdrawals:
+After the current customer-access/authentication check and after $c is loaded, add:
+
+$withdrawalAvailable = WithdrawalRequestService::availableBalance($db, (int)$c['id']);
+$withdrawalRows = WithdrawalRequestService::customerRows($db, (int)$c['id']);
+$withdrawalRequestKey = bin2hex(random_bytes(16));
+$csrfToken = csrf_token(); // IMPORTANT: use the project's EXISTING CSRF helper name here.
+$customerCode = (string)$c['code'];
+include __DIR__.'/../views/withdrawal_request_panel.php';
+
+Place this panel BEFORE the existing "Settled collections" table. Do not remove that table.
+
+3) Add POST route using the same customer access guard as the existing withdrawals page:
+
+if ($method === 'POST' && preg_match('#^/c/([A-Za-z0-9_-]+)/withdrawals/request$#', $path, $m)) {
+    // REUSE EXISTING customer auth/access check and CSRF validation here.
+    $c = /* existing customer lookup by $m[1] */;
+    $plainAccount = preg_replace('/\s+/', '', trim((string)($_POST['account_number'] ?? '')));
+    $request = WithdrawalRequestService::create($db, (int)$c['id'], $_POST, (string)$config['app_key']);
+
+    $to = trim((string)($config['withdrawal_admin_email'] ?? getenv('WITHDRAWAL_ADMIN_EMAIL') ?: ''));
+    if ($to !== '') {
+        $mail = WithdrawalRequestService::adminEmailPayload($c, $request, $plainAccount);
+        // Use the EXISTING YEEDIPAY Mailer helper; do not add a second SMTP library.
+        Mailer::send($config, $to, $mail['subject'], $mail['html']);
+        $st=$db->prepare('UPDATE withdrawal_requests SET emailed_at=NOW() WHERE id=?');
+        $st->execute([(int)$request['id']]);
+    }
+    redirect('/c/'.rawurlencode((string)$c['code']).'/withdrawals');
+}
+
+IMPORTANT:
+- Do not change payment SUCCESS logic.
+- Do not change settlements/statements code.
+- Do not expose full bank account on customer page; only last 4.

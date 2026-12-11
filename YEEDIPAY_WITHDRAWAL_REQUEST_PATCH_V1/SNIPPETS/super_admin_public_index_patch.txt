@@ -1,0 +1,26 @@
+TARGET: <PROJECT_ROOT>/super-admin/public/index.php
+DO NOT replace whole file. Merge these new routes with the existing SUPERADMIN auth/CSRF pattern.
+
+use App\WithdrawalRequestService;
+
+GET /super-admin/withdrawal-requests:
+$withdrawals = WithdrawalRequestService::adminRows($db, (string)$config['app_key']);
+$csrfToken = csrf_token(); // use existing helper name
+include __DIR__.'/../views/withdrawal_requests.php';
+
+POST /super-admin/withdrawal-requests/{ID}/processing:
+WithdrawalRequestService::markProcessing($db, (int)$id);
+redirect('/super-admin/withdrawal-requests');
+
+POST /super-admin/withdrawal-requests/{ID}/paid:
+WithdrawalRequestService::markPaid($db, (int)$id, (string)($_POST['bank_utr'] ?? ''), (string)($_POST['admin_note'] ?? ''));
+redirect('/super-admin/withdrawal-requests');
+
+POST /super-admin/withdrawal-requests/{ID}/reject:
+WithdrawalRequestService::reject($db, (int)$id, (string)($_POST['admin_note'] ?? ''));
+redirect('/super-admin/withdrawal-requests');
+
+Security:
+- These routes are SUPERADMIN/CHECKER only according to the project's existing role guard.
+- Full account number appears only on this protected Super Admin screen and in configured admin email.
+- Never collect/store bank login password, OTP or transaction PIN.

@@ -1,0 +1,28 @@
+services:
+  db:
+    image: mariadb:11.4
+    environment:
+      MARIADB_DATABASE: yeedipay_integration
+      MARIADB_USER: yeedipay_test
+      MARIADB_PASSWORD: yeedipay_test_password
+      MARIADB_ROOT_PASSWORD: integration_root_password
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 2s
+      timeout: 5s
+      retries: 30
+    volumes:
+      - ../../database/schema.sql:/docker-entrypoint-initdb.d/001-schema.sql:ro
+
+  php:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    working_dir: /app
+    env_file:
+      - .env.integration
+    volumes:
+      - ../..:/app
+    depends_on:
+      db:
+        condition: service_healthy

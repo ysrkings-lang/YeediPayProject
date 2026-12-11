@@ -1,0 +1,46 @@
+# YEEDIPAY unified-router Nginx example.
+# All hosts share one root; only known public static assets are served directly.
+server {
+    listen 443 ssl http2;
+    server_name customer.yeedipay.in pay.yeedipay.in admin.yeedipay.in superadmin.yeedipay.in sms-demo.yeedipay.in;
+    root /var/www/yeedipay;
+    index index.php;
+
+    # Configure certificate paths for your server/ACME provider.
+    # ssl_certificate /etc/letsencrypt/live/yeedipay/fullchain.pem;
+    # ssl_certificate_key /etc/letsencrypt/live/yeedipay/privkey.pem;
+
+    add_header X-Content-Type-Options nosniff always;
+    add_header Referrer-Policy strict-origin-when-cross-origin always;
+    add_header X-Frame-Options SAMEORIGIN always;
+
+    # Dotfiles are private. Root index.php is the only executable PHP web entrypoint.
+    location ~ /\. { return 404; }
+
+    # Serve only explicitly public static asset types from public asset folders.
+    location ~* ^/(admin/public|customer/public|super-admin/public|image|video)/.*\.(?:css|js|png|jpe?g|gif|svg|webp|ico|woff2?|ttf|mp4)$ {
+        try_files $uri @yeedipay;
+        expires 1d;
+        add_header X-Content-Type-Options nosniff always;
+    }
+
+    # Everything else enters the unified root router; source/private files are never served as files.
+    location / { try_files /__YEEDIPAY_NO_DIRECT_FILE__ /index.php?$query_string; }
+
+    location = /index.php {
+        include fastcgi_params;
+        fastcgi_param SCRIPT_FILENAME $document_root/index.php;
+        fastcgi_param SCRIPT_NAME /index.php;
+        fastcgi_param HTTP_AUTHORIZATION $http_authorization;
+        fastcgi_pass unix:/run/php/php8.2-fpm.sock;
+    }
+
+    # Any other direct PHP path is forbidden.
+    location ~ \.php$ { return 404; }
+}
+
+server {
+    listen 80;
+    server_name customer.yeedipay.in pay.yeedipay.in admin.yeedipay.in superadmin.yeedipay.in sms-demo.yeedipay.in;
+    return 301 https://$host$request_uri;
+}

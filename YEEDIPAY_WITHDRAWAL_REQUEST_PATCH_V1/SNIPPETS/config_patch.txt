@@ -1,0 +1,8 @@
+LIVE .env: ADD only this line; do not overwrite the current .env.
+
+WITHDRAWAL_ADMIN_EMAIL=your-operations-email@example.com
+
+If the project builds $config from .env explicitly, map it as:
+'withdrawal_admin_email' => getenv('WITHDRAWAL_ADMIN_EMAIL') ?: '',
+
+Use the existing SMTP/Mailer configuration already used by YEEDIPAY.

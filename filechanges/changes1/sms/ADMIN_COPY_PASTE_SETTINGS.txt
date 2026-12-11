@@ -1,0 +1,17 @@
+YEEDIPAY DEMO SMS GATEWAY SETTINGS
+
+Gateway Name: YEEDIPAY Demo SMS Gateway
+Endpoint URL: https://sms-demo.yeedipay.in/send.php
+HTTP Method: POST
+Content Type: json
+Auth Header Name: Authorization
+Auth Prefix: Bearer 
+Auth Token: CHANGE_TO_A_LONG_RANDOM_TOKEN
+Sender ID: YEEDIPAY
+Request Template:
+{"phone":"{phone}","message":"{message}","sender_id":"{sender_id}","template_id":"{template_id}"}
+
+Inbox:
+https://sms-demo.yeedipay.in/inbox.php?key=CHANGE_TO_A_LONG_RANDOM_TOKEN
+
+NOTE: Demo only. Logs SMS on server; does NOT send a real SMS to a mobile.

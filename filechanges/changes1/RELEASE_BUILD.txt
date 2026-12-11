@@ -1,0 +1,5 @@
+Release: YEEDIPAY 5-Phone / 10-SIM Production Hardened
+Built UTC: 2026-10-31T14:46:54Z
+Source commit: 41b1226c3e52d2827b1db64ec011198dc8b3956f
+Routing default: MULTI_QR_ROUTING_ENABLED=false
+Android binary: NOT INCLUDED — build/sign fresh from android-dual-sim-relay/

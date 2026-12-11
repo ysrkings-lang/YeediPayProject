@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "yeedipay",
+      "runtimeExecutable": "php",
+      "runtimeArgs": ["-S", "localhost:8000", "router.php"],
+      "port": 8000
+    }
+  ]
+}

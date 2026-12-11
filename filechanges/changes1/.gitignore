@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+storage/logs/*
+storage/cache/*
+.superpowers/
+.worktrees/
+*.log
+
+!.env.production.example
+!deploy/integration/.env.integration

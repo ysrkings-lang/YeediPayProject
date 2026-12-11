@@ -1,0 +1,10 @@
+#Wed Oct 28 11:22:20 IST 2026
+base.2=D\:\\Downloads\\YEEDIPAY_5PHONE_10SIM_FULL_SOURCE_2026-10-28\\Dual Sim\\android-dual-sim-relay\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\14\\classes.dex
+path.2=14/classes.dex
+base.1=D\:\\Downloads\\YEEDIPAY_5PHONE_10SIM_FULL_SOURCE_2026-10-28\\Dual Sim\\android-dual-sim-relay\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\0\\classes.dex
+path.1=0/classes.dex
+base.0=D\:\\Downloads\\YEEDIPAY_5PHONE_10SIM_FULL_SOURCE_2026-10-28\\Dual Sim\\android-dual-sim-relay\\app\\build\\intermediates\\dex\\debug\\mergeExtDexDebug\\classes.dex
+renamed.2=classes3.dex
+renamed.1=classes2.dex
+renamed.0=classes.dex
+path.0=classes.dex

@@ -1,0 +1,29 @@
+# YEEDIPAY unified-router Apache example.
+# All public hosts MUST point to the same project root so root index.php can select the surface by Host.
+<VirtualHost *:443>
+    ServerName customer.yeedipay.in
+    ServerAlias pay.yeedipay.in admin.yeedipay.in superadmin.yeedipay.in sms-demo.yeedipay.in
+    DocumentRoot /var/www/yeedipay
+
+    <Directory /var/www/yeedipay>
+        Options -Indexes
+        AllowOverride All
+        Require all granted
+        DirectoryIndex index.php
+    </Directory>
+
+    # TLS directives/certificate paths are environment-specific; configure with your ACME/cPanel provider.
+    # SSLEngine on
+    # SSLCertificateFile /etc/letsencrypt/live/yeedipay/fullchain.pem
+    # SSLCertificateKeyFile /etc/letsencrypt/live/yeedipay/privkey.pem
+
+    ErrorLog ${APACHE_LOG_DIR}/yeedipay-error.log
+    CustomLog ${APACHE_LOG_DIR}/yeedipay-access.log combined
+</VirtualHost>
+
+# Optional HTTP -> HTTPS redirect vhost.
+<VirtualHost *:80>
+    ServerName customer.yeedipay.in
+    ServerAlias pay.yeedipay.in admin.yeedipay.in superadmin.yeedipay.in sms-demo.yeedipay.in
+    Redirect permanent / https://customer.yeedipay.in/
+</VirtualHost>

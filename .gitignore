@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+storage/logs/*
+storage/cache/*
+.superpowers/
+.worktrees/
+*.log
+
+# live data dumps and large binaries - never publish
+pimfi131_*.sql
+backup_before_*.sql
+*.zip
+*.whl
